@@ -5,7 +5,7 @@
 인공지능을 전공하며 피지컬 AI와 로봇 손(Dexterous Manipulation)을 공부하는 학부생의 연구·구현 노트입니다.
 논문과 공식 기술 문서를 읽고 정리한 핵심 원리부터 Isaac Lab·MuJoCo 시뮬레이션 실습, 직접 설계한 제어·정책 비교 실험의 시행착오까지 단계별로 쌓아갑니다.
 
-📓 **연구 노트(블로그)**: [Velog 연구 노트 바로가기](https://velog.io/@gp-ai-h1217/posts)
+📓 **연구 노트(블로그)**: [Velog 연구 노트](https://velog.io/@gp-ai-h1217/posts) · [손끝의 Physical AI (Tistory)](https://dexterous-notes.tistory.com)
 
 ---
 
@@ -45,12 +45,14 @@ physical-AI-hand-lab/
 - **로봇 손**: Tesla Optimus Gen-2 Hand (22 DoF, 텐던 구동), 엔비디아 로봇 손 연구 동향
 - **시뮬레이션**: NVIDIA Isaac Lab, MuJoCo
 - **학습·제어**: 강화학습(RL), Sim-to-Real, VLA(Vision-Language-Action)
+- **논문 리뷰·자료 정리**: arXiv / alphaXiv에서 논문을 찾아 읽고, 핵심 원리와 실험 조건을 마크다운 노트로 정리
 
 ---
 
 ## 🔗 Links
 
 - 📓 Velog 연구 노트: <https://velog.io/@gp-ai-h1217/posts>
+- ✍️ 손끝의 Physical AI (Tistory): <https://dexterous-notes.tistory.com>
 - 💻 GitHub 저장소: <https://github.com/KG04-kr/physical-AI-hand-lab>
 
-> 각 단계의 자세한 공부 기록과 해석은 벨로그에, 코드와 실험 결과는 이 저장소에 정리합니다.
+> 각 단계의 자세한 공부 기록과 해석은 Velog와 Tistory 블로그에, 코드와 실험 결과는 이 저장소에 정리합니다.
