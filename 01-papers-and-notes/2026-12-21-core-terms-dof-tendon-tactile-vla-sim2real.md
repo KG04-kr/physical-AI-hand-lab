@@ -3,7 +3,7 @@
 - 작성일: 2026-12-21
 - 연결 글: Velog [Physical AI #2] 1편 쓰면서 막혔던 용어 5개
 - 범위: 1편(피지컬 AI와 로봇 손)에서 처음 접한 용어 5개를 다시 정리한 노트
-- 참고 자료: 논문, 공식 문서, MuJoCo Menagerie Shadow Hand XML. 아래 확인 코드는 아직 내 환경에서 직접 돌려 보지 않았다.
+- 참고 자료: 논문, 공식 문서, MuJoCo Menagerie Shadow Hand XML. 아래 Shadow Hand 모델 값은 공식 문서와 GitHub XML 파일을 찾아 확인한 값이며(아직 직접 실행 전), 확인 코드는 내 환경에서 아직 돌려 보지 않았다.
 
 ## 핵심 요약
 
@@ -56,7 +56,7 @@ for i in range(m.ntendon):
     print(mj.mj_id2name(m, mj.mjtObj.mjOBJ_TENDON, i))
 ```
 
-Menagerie 모델 기준으로 나와야 하는 출력 (2026-12 기준 XML):
+공식 문서와 GitHub XML 파일(`right_hand.xml`, 2026-12 기준)을 찾아 확인한 값. 아직 직접 실행 전이므로 아래는 실행했을 때 나와야 할 출력:
 
 ```text
 joints: 24 actuators: 20 tendons: 4
@@ -84,7 +84,7 @@ rh_LFJ0
 | 논문 기준 | 논문 원문(초록·해당 절)으로 확인 | RT-2, OpenAI 2018, GelSight, Tobin 2017(요지만) |
 | 보도 기준 | 언론 보도로만 확인 | 테슬라 Gen 2 손 11-DoF·촉각 센싱, 신형 손(2024-11) 22-DoF·텐던 구동 |
 | 확인 필요 | 공식 근거 없음 | 테슬라 신형 손 텐던의 적용 단계, Optimus V3 손 사양, 촉각 센서 방식 |
-| 모델 파일 확인 | 공개된 모델 XML을 읽어 확인 (직접 실행 전) | MuJoCo Shadow Hand 관절·액추에이터·텐던 수 |
+| 공식 문서·GitHub XML 확인 | 공개된 모델 XML 파일을 찾아 읽어 확인 (아직 직접 실행 전) | MuJoCo Shadow Hand 관절·액추에이터·텐던 수 |
 
 ## 참고 출처
 

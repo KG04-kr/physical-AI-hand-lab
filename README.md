@@ -13,7 +13,7 @@
 
 | 단계 | 주제 | 주요 내용 | 상태 |
 |:---:|:---|:---|:---:|
-| **Phase 1** | 세팅 및 첫 분석 노트 | Tesla Optimus Hand (Gen-2·차세대) 하드웨어 구조 분석, NVIDIA Isaac Lab 아키텍처 파악, 개발 환경 세팅 | 🚧 진행 중 |
+| **Phase 1** | 세팅 및 첫 분석 노트 | Tesla Optimus Hand (Gen 2 11-DoF / 2024-11 신형 22-DoF) 하드웨어 구조 분석, NVIDIA Isaac Lab 아키텍처 파악, 개발 환경 세팅 | 🚧 진행 중 |
 | **Phase 2** | 핵심 원리 정복 | Kinematic / Dynamic 모델링, DoF·텐던 구동, 촉각 센서·힘 제어, Sim-to-Real, VLA·RL 기초 | ⏳ 예정 |
 | **Phase 3** | 시뮬레이션 실습 | Isaac Lab / MuJoCo 환경 구축, 로봇 손 제어와 파지(Grasping) 예제 실행, 코드·영상 정리 | ⏳ 예정 |
 | **Phase 4** | 나만의 실험 완성 | 제어·정책 비교 실험 설계·구현(예: 파지 성공률 비교) 및 결과 분석 정리 | ⏳ 예정 |
@@ -42,8 +42,9 @@ physical-AI-hand-lab/
 
 ## 🔧 다루는 것
 
-- **로봇 손**: Tesla Optimus Hand (Gen-2 11-DoF → 차세대 22-DoF, 텐던 구동), 엔비디아 로봇 손 연구 동향
-  - Gen-2 손(2023-12)과 차세대 손(2024-11 공개)은 서로 다른 세대다. 수치는 테슬라 발표를 인용한 언론 보도 기준이며 공식 사양서는 공개되지 않았다. ([Electrek, 2024-11-29](https://electrek.co/2024/11/29/tesla-unveils-upgraded-optimus-robot-hand-but-impressive-demo-is-again-teleoperated/))
+- **로봇 손**: Tesla Optimus Hand (Gen 2 11-DoF / 2024-11 신형 22-DoF, 텐던 구동), 엔비디아 로봇 손 연구 동향
+  - Gen 2 손(2023-12 공개): 11-DoF. 2024-11 신형 손: 손 22-DoF(+ 손목·전완 3), 액추에이터를 전완부로 옮긴 텐던 구동. 두 세대는 별개다.
+  - 수치는 테슬라 발표를 인용한 언론 보도 기준이며 공식 사양서는 공개되지 않았다. ([Electrek, 2024-11-29](https://electrek.co/2024/11/29/tesla-unveils-upgraded-optimus-robot-hand-but-impressive-demo-is-again-teleoperated/))
 - **시뮬레이션**: NVIDIA Isaac Lab, MuJoCo
 - **학습·제어**: 강화학습(RL), Sim-to-Real, VLA(Vision-Language-Action)
 - **논문 리뷰·자료 정리**: arXiv / alphaXiv에서 논문을 찾아 읽고, 핵심 원리와 실험 조건을 마크다운 노트로 정리
