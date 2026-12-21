@@ -37,8 +37,8 @@ VLA ──► 언어 명령 → 행동 출력, 손 제어는 빠른 별도 모�
 
 | 용어 | 테슬라 (Optimus) | 엔비디아 |
 |---|---|---|
-| DoF | Gen 2 손 11-DoF (**보도 기준**), 차세대 22-DoF (**확인 필요**, 공식 사양 없음) | 손 하드웨어 제품 없음 (**공개 자료에서 확인되지 않음**) |
-| Tendon-driven | **공개 자료에서 확인되지 않음** | 해당 없음 |
+| DoF | Gen 2 손(2023-12) 11-DoF (**보도 기준**) → 신형 손(2024-11) 손 22-DoF + 손목·전완 3 (**보도 기준**, 테슬라 발표 인용) | 손 하드웨어 제품 없음 (**공개 자료에서 확인되지 않음**) |
+| Tendon-driven | 신형 손(2024-11): 액추에이터 전완부 이동, 텐던 구동 (**보도 기준**, 적용 단계는 **확인 필요**) | 해당 없음 |
 | Tactile Sensor | Gen 2 "모든 손가락 촉각 센싱" (**보도 기준**), 센서 방식 미공개 | Isaac Lab 시각-촉각 센서 지원 (**공식 문서·논문 기준**) |
 | VLA | **공개 자료에서 확인되지 않음** | GR00T N1 / N1.6 오픈 VLA (**공식 확인**) |
 | Sim-to-Real | **공개 자료에서 확인되지 않음** | Isaac Lab GPU 병렬 시뮬레이션 (**공식 확인**, 성능 수치는 회사 주장) |
@@ -82,8 +82,8 @@ rh_LFJ0
 |---|---|---|
 | 공식 확인 | 제조사·회사 공식 자료로 확인 | Shadow Hand 사양, GR00T N1, Isaac Lab |
 | 논문 기준 | 논문 원문(초록·해당 절)으로 확인 | RT-2, OpenAI 2018, GelSight, Tobin 2017(요지만) |
-| 보도 기준 | 언론 보도로만 확인 | 테슬라 Gen 2 손 11-DoF·촉각 센싱 |
-| 확인 필요 | 공식 근거 없음 | 테슬라 22-DoF 손, 테슬라 손의 구동 방식·센서 방식 |
+| 보도 기준 | 언론 보도로만 확인 | 테슬라 Gen 2 손 11-DoF·촉각 센싱, 신형 손(2024-11) 22-DoF·텐던 구동 |
+| 확인 필요 | 공식 근거 없음 | 테슬라 신형 손 텐던의 적용 단계, Optimus V3 손 사양, 촉각 센서 방식 |
 | 직접 검증 | 내가 코드를 실행해 확인 | MuJoCo Shadow Hand 관절·액추에이터·텐던 수 |
 
 ## 참고 출처
@@ -97,3 +97,5 @@ rh_LFJ0
 - *GR00T N1*, arXiv:2503.14734 — https://arxiv.org/abs/2503.14734
 - *Isaac Lab*, arXiv:2511.04831 — https://arxiv.org/abs/2511.04831
 - Not a Tesla App, *Tesla Unveils Optimus Robot Gen 2* (2023-12-13) — https://notateslaapp.com/news/1821/tesla-unveils-optimus-robot
+- Electrek, *Tesla unveils upgraded Optimus robot hand, but impressive demo is again teleoperated* (2024-11-29) — https://electrek.co/2024/11/29/tesla-unveils-upgraded-optimus-robot-hand-but-impressive-demo-is-again-teleoperated/
+- The Decoder, *Tesla gives Optimus robot a new hand with improved grip and sensors* (2024-11) — https://the-decoder.com/tesla-gives-optimus-robot-a-new-hand-with-improved-grip-and-sensors/
